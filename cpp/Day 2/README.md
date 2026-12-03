@@ -1,4 +1,4 @@
-# 🚀 C++ — Day 2: Loops, Digit Manipulation & Number Classification
+#  C++ — Day 2: Loops, Digit Manipulation & Number Classification
 
 Welcome to **C++ Day 2** of Syntax Squad Leadership Week 1!
 
