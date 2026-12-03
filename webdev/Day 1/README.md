@@ -91,6 +91,12 @@ Your profile card must contain the following information:
 - Four skill badges: JavaScript, React, Node.js, and Python.
 - A call-to-action button labelled **View Full Profile**.
 
+### Social Media Icons
+
+- Use **Font Awesome icons** for the social media links (GitHub, LinkedIn, Twitter/X, etc.).
+- Do not use plain text or emojis as substitutes for social media icons.
+- Make sure the icons are properly aligned and visually consistent with the reference design.
+
 Keep the text and information consistent with the reference image.
 
 
