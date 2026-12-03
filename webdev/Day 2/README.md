@@ -4,203 +4,156 @@
 
 ## 1. Challenge Overview
 
-Welcome to Day 2 of the Syntax Squad Leadership Week!
+For Day 2, you will build a responsive **E-Commerce Product Card** using HTML and CSS.
 
-Today, we will continue strengthening our HTML and CSS fundamentals by recreating an e-commerce product card from a provided design reference.
+Your goal is to reproduce the provided design as closely as possible while practicing CSS positioning, transformations, layout techniques, and visual styling.
 
-This challenge focuses on understanding CSS positioning, layout, spacing, and visual styling while building a reusable product card component.
-
-You will also practice combining different CSS properties to create specific visual effects, particularly the diagonal discount ribbon.
-
-**Your mission:** Reproduce the provided Product Card design as accurately as possible while ensuring that it displays properly across different screen sizes.
+This challenge will help you understand how to combine different CSS properties to create a clean and attractive user interface.
 
 ## 2. Problem Statement
 
-Imagine you are a frontend developer working on an e-commerce platform.
+Imagine you are developing an e-commerce website.
 
-Your team needs a reusable product card component that displays essential product information, including a product image, product name, price, description, discount badge, and an Add to Cart button.
+Your task is to create a product card that displays:
 
-The design team has provided a reference showing how the component should look.
+- A product image.
+- A diagonal discount ribbon showing **20% OFF**.
+- The product name.
+- The product price.
+- A short product description.
+- An **ADD TO CART** button with a shopping cart icon.
 
-Your task is to recreate this interface using HTML and CSS.
-
-The final interface must closely match the provided reference design, paying particular attention to the product image, diagonal discount ribbon, text alignment, spacing, colors, and button styling.
+The final result should closely match the reference design.
 
 ## 3. Design Reference
 
 Use the following image as your visual reference:
 
-![Product Card Reference](../assets/images/reference-design.png)
+![Product Card Reference](assets/images/reference-design.png)
 
-**Important:** Your goal is to reproduce the design, not redesign it. Try to stay as close as possible to the reference.
+Pay attention to the card dimensions, spacing, alignment, colors, typography, and especially the diagonal discount ribbon.
 
 ## 4. Provided Assets
 
-The following assets should be available in the `assets/` directory:
+The following assets are available in the `assets/images/` directory:
 
-| Asset | Description |
+| File | Description |
 |---|---|
-| `images/reference-design.png` | Complete reference design |
-| `images/product-image.png` | Product image to use in your card |
+| `reference-design.png` | Screenshot of the expected design |
+| `product-image.png` | Product image to use in your card |
 
-Use the provided product image rather than replacing it with another image.
+You must use the provided product image.
 
 ## 5. Color Palette
 
-Use the following color palette to reproduce the reference design.
+Use the following colors to reproduce the design:
 
-| Element | HEX Code |
-|---|---|
-| Page background | `#F4F4F4` |
-| Product card | `#FFFFFF` |
-| Discount ribbon | `#E53935` |
-| Discount text | `#FFFFFF` |
-| Product title | `#333333` |
-| Product price | `#F39C12` |
-| Product description | `#666666` |
-| Add to Cart button | `#2563EB` |
-| Button text | `#FFFFFF` |
-| Card border / shadow | `#E0E0E0` |
-
-You may use CSS variables to organize your colors.
-
-Example:
-
-```css
-:root {
-    --background-color: #F4F4F4;
-    --card-color: #FFFFFF;
-    --discount-color: #E53935;
-    --price-color: #F39C12;
-    --button-color: #2563EB;
-    --primary-text: #333333;
-    --secondary-text: #666666;
-    --border-color: #E0E0E0;
-}
-```
+| Element | Color | Hex Code |
+|---|---|---|
+| Page background | Light Gray | `#F4F4F4` |
+| Product card | White | `#FFFFFF` |
+| Discount ribbon | Red | `#E53935` |
+| Discount text | White | `#FFFFFF` |
+| Product title | Dark Gray | `#333333` |
+| Product price | Orange | `#F39C12` |
+| Product description | Gray | `#666666` |
+| Add to Cart button | Blue | `#2563EB` |
+| Button text | White | `#FFFFFF` |
+| Card border/shadow | Light Gray | `#E0E0E0` |
 
 ## 6. Content Requirements
 
-Your product card must contain the following elements:
+Your product card must contain the following information:
 
-### Product Image Section
+**Product Name:** Wireless Headphones
 
-- Product image.
-- A diagonal discount ribbon displaying **20% OFF**.
+**Price:** $49.99
 
-### Product Information Section
+**Discount:** 20% OFF
 
-- Product name.
-- Product price.
-- Short product description.
+**Description:**
+Experience high-quality sound with these comfortable wireless headphones. Perfect for music, calls, and everyday use.
 
-### Action Section
+**Button:** ADD TO CART
 
-- A button labelled **ADD TO CART**.
-- A shopping cart icon inside the button.
-
-Keep the content and visual arrangement consistent with the reference image.
+You can use Font Awesome to display the shopping cart icon.
 
 ## 7. Technical Requirements
 
-- Use HTML5 and CSS3.
-- Write clean and properly indented code.
-- Use external CSS rather than putting all styles inside the HTML file.
-- Use Flexbox and/or CSS Grid where appropriate.
-- Use meaningful class names.
-- Avoid unnecessary duplication in your CSS.
-- Use `position: relative` and `position: absolute` where appropriate.
-- Use `transform: rotate()` to create the diagonal discount ribbon.
-- Use `overflow: hidden` where necessary to control overflowing elements.
+Your implementation must follow these requirements:
+
+- Use **HTML5** for the page structure.
+- Use **CSS3** for styling.
+- Write your CSS in an external stylesheet (`style.css`).
+- Use Flexbox or CSS Grid where appropriate.
+- Use semantic and meaningful class names.
+- Use `position: relative` and `position: absolute` to position the discount ribbon.
+- Use `transform: rotate()` to create the diagonal ribbon effect.
+- Use `overflow: hidden` where necessary to keep the ribbon within the card.
 - Use Font Awesome for the shopping cart icon.
-- Do not use Bootstrap, Tailwind CSS, or other CSS frameworks.
-- JavaScript is not required for this challenge.
+- Do not use CSS frameworks such as Bootstrap or Tailwind CSS.
+- JavaScript is not required.
 
 ## 8. Expected Project Structure
 
-Organize your submission as follows:
+Organize your submission using the following structure:
 
 ```text
 Day 2/
-│
 ├── README.md
-│
 ├── assets/
 │   └── images/
 │       ├── reference-design.png
 │       └── product-image.png
-│
 └── submissions/
     └── your-name/
         ├── index.html
         └── style.css
 ```
 
-Replace `your-name` with your name or GitHub username.
-
-For example:
-
-```text
-submissions/
-    └── faris/
-        ├── index.html
-        └── style.css
-```
+Replace `your-name` with your GitHub username.
 
 ## 9. Deliverables
 
-Before submitting, make sure you have:
+Each participant must submit:
 
-- [ ] A complete HTML file.
-- [ ] An external CSS file.
-- [ ] A product card that closely matches the reference.
-- [ ] A properly positioned diagonal discount ribbon.
-- [ ] A functional-looking Add to Cart button with a shopping cart icon.
-- [ ] A responsive layout for desktop, tablet, and mobile.
-- [ ] Properly organized project files.
-- [ ] Tested the result at different screen sizes.
+1. `index.html` — the HTML structure of the product card.
+2. `style.css` — all CSS styles used in the project.
+
+Make sure your code is properly organized, readable, and easy to understand.
 
 ## 10. Evaluation Criteria
 
-Your work will be reviewed based on the following criteria:
+Your work will be evaluated based on the following criteria:
 
-| Criteria | What We Evaluate |
+| Criteria | Description |
 |---|---|
-| HTML Structure | Clean, semantic, and organized markup |
-| Visual Accuracy | Similarity to the reference design |
-| CSS Fundamentals | Proper use of CSS properties and layout techniques |
-| Positioning | Correct positioning and rotation of the discount ribbon |
-| Responsiveness without media queries | Adaptation to different screen sizes |
-| Code Quality | Readability, naming, and organization |
-| Attention to Detail | Spacing, alignment, typography, and consistency |
+| Design Accuracy | How closely your result matches the reference |
+| HTML Structure | Clean, semantic, and well-organized HTML |
+| CSS Styling | Proper use of CSS properties and techniques |
+| Positioning | Correct implementation of the diagonal discount ribbon |
+| Layout | Proper alignment, spacing, and element arrangement |
+| Responsiveness | Adaptation to different screen sizes without media queries |
+| Code Quality | Readable, organized, and maintainable code |
 
 ## 11. Deadline & Submission
 
-<badge color="success">Deadline: 24 Hours</badge>
+**Deadline:** 24 hours after the challenge is published.
 
-You have **24 hours from the official publication of this challenge** to complete and submit your work.
+Submit your work in your personal folder:
 
-Before the deadline:
+```text
+webdev/Day 2/submissions/your-github-username/
+```
 
-1. Complete your implementation.
-2. Place your files inside `submissions/your-name/`.
-3. Push your work to the GitHub repository.
-4. Make sure your submission is accessible for review.
-
-Late submissions should be communicated to the team.
+Follow the team's Git workflow when submitting your solution.
 
 ## 12. Final Reminder
 
-Don't rush to write CSS without understanding the structure of the design.
+The objective is not simply to reproduce the design.
 
-Pay special attention to the discount ribbon. Understanding how `position: relative`, `position: absolute`, `transform: rotate()`, and `overflow: hidden` work together is one of the main learning objectives of this challenge.
+Focus on understanding **how and why** different CSS properties work together, especially when positioning and transforming elements.
 
-Take your time to analyze, plan, build, test, and improve your implementation.
+Take your time, experiment, and learn from the challenges you encounter.
 
-The objective is not simply to finish the challenge. It is to understand the concepts you use and become more confident applying them.
-
-**Learn → Build → Face Problems → Solve → Understand → Grow.**
-
-Let's build!
-
-**Syntax Squad — Learn Together. Build Together. Grow Together.**
+**Learn. Build. Practice. Improve.**
