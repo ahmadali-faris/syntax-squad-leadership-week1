@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Link css -->
+   <link rel="stylesheet" href="style.css">
+  <title>Dashboard</title>
+</head>
+<body>
+  <!-- Nav bar -->
+   <nav>
+    <h1>Admin</h1>
+    <a href="#" class="active">Dashboard</a>
+    <a href="#">Users</a>
+    <a href="#">Orders</a>
+    <a href="#">Settings</a>
+   </nav>
+
+   <!-- MAIN -->
+    <main>
+      <header>
+        <h2>Dashboard</h2>
+        <button>+ Add user</button>
+      </header>
+
+      <div class="stats">
+
+        <div class="card">
+          <span>Users</span>
+          <strong>1,204</strong>
+        </div>
+
+        <div class="card">
+          <span>Revenue</span>
+          <strong>$8,430</strong>
+        </div>
+
+        <div class="card">
+          <span>Orders</span>
+          <strong>312</strong>
+        </div>
+
+        <div class="card">
+          <span>Pending</span>
+          <strong>18</strong>
+        </div>
+
+      </div>
+
+      <!-- TABLE -->
+       <table>
+        <tr>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Role</th>
+          <th>Status</th>
+        </tr>
+
+        <tr>
+          <td>Ava chen</td>
+          <td>ava@site.com</td>
+          <td>Admin</td>
+          <td><span class="active">Active</span></td>
+        </tr>
+
+        <tr>
+          <td>Leo Messi</td>
+          <td>leo@site.com</td>
+          <td>Editor</td>
+          <td><span class="active">Active</span></td>
+        </tr>
+
+        <tr>
+          <td>Priya Nair</td>
+          <td>prya@site.com</td>
+          <td>Viewer</td>
+          <td><span class="pending">Pending</span></td>
+        </tr>
+       </table>
+    </main>
+</body>
+</html>
