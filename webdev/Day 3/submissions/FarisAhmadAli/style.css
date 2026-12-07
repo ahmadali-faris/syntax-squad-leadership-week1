@@ -1,0 +1,141 @@
+/* BOILERPLATE */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html{
+  font-size: 100%;
+  scroll-behavior: smooth;
+}
+
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  min-height: 100vh;
+  background-color: midnightblue;
+  color: white;
+
+}
+
+nav{
+  width: 200px;
+  background-color: #1a2d4a ;
+  color: lightsteelblue;
+  padding: 20px;
+}
+
+nav h1{
+  color: goldenrod;
+  font-size: 10px;
+  margin-bottom: 24px;
+}
+
+nav a{
+  display: block;
+  color: lightsteelblue;
+  text-decoration: none;
+  padding: 8px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+nav a:hover, 
+nav a.active{
+  background-color: #2a3d5a;
+  color: goldenrod;
+}
+
+main{
+  flex: 1;
+  padding: 24px;
+}
+header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+header button{
+  background: goldenrod;
+  color: midnightblue;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+header button:hover{
+  background: whitesmoke;
+}
+
+.stats{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+.card{
+  display: block;
+  min-width: 140px;
+  background: #1a2d4a;
+  padding: 16px;
+  border-radius: 8px;
+  border: 1px solid #2a3d5a;
+}
+
+.card span{
+  display: block;
+  font-size: 13px;
+  margin-top: 4px;
+  color: goldenrod;
+}
+
+.card strong{
+  display: block;
+  font-size: 22px;
+  margin-top: 4px;
+  color: goldenrod;
+}
+
+table{
+  width: 100%;
+  background: #1a2d4a;
+  border-collapse: collapse;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #2a3d5a;
+}
+th,td{
+  text-align: left;
+  padding: 10px 14px;
+  font-size: 14px;
+  border-bottom: 1px solid #2a3d5a;
+}
+th{
+  background: #0d1b2a;
+  color: goldenrod;
+}
+tr:last-child td{
+border-bottom: none;
+}
+td{
+  color: lightsteelblue;
+}
+.active{
+  background: darkgreen;
+  color: lightgreen;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+}
+.pending{
+  background: goldenrod;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 12px ;
+}
